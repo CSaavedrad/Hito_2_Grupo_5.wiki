@@ -1,4 +1,4 @@
-## [Wiki grupo 6](home)
+# [Wiki grupo 6](home)
 # INF 239
 - [Diagrama de contexto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Diagrama-de-contexto)
 - [Modelo de dominio](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-dominio)
