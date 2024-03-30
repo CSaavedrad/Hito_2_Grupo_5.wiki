@@ -1,1 +1,2 @@
-Welcome to the Hito_2_Grupo_5 wiki!
+Bienvenido a la Wiki del grupo 6 inf 225
+* [diagrama de contexto]()
