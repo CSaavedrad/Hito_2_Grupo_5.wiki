@@ -1,8 +1,8 @@
 # [Home](home)
-## INF 239
+### INF 239
 - [Actores relevantes y Diagrama de contexto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Diagrama-de-contexto)
 - [Modelo de dominio](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-dominio)
 - [Modelo de clases](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-clases)
-## INF 225
+### INF 225
 - [Autoevaluación del proyecto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Autoevaluación-del-proyecto)
 - [Análisis de Riesgos](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Análisis-de-Riesgos)
