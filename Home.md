@@ -4,5 +4,5 @@ Bienvenido a la Wiki del grupo 6 inf 225
 * [Modelo de dominio](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-dominio)
 * [Modelo de clases](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-clases)
 ## INF 225
-* [Autoevaluación del proyecto]()
+* [Autoevaluación del proyecto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Autoevaluación-del-proyecto)
 * [Análisis de Riesgos](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Análisis-de-Riesgos)
