@@ -1,4 +1,4 @@
-# [Home](home)
+### [Home](home)
 # INF 239
 - [Actores relevantes y Diagrama de contexto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Diagrama-de-contexto)
 - [Modelo de dominio](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-dominio)
