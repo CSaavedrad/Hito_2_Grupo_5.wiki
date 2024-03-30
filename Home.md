@@ -5,4 +5,4 @@ Bienvenido a la Wiki del grupo 6 inf 225
 * [Modelo de Clases]()
 # INF 225
 * [Autoevaluación del proyecto]()
-* [Análisis de Riesgos]()
+* [Análisis de Riesgos](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Análisis-de-Riesgos)
