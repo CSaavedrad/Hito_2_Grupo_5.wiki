@@ -1,11 +1,12 @@
 haciendo uso de SEMAT realizaremos una autoevaluación del proyecto base de INF 239
 
-![essence_kernel_-_detail_cards_checklist (1) (2)_page-0001 (2)_page-0001](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/94475140/92e4eb49-099c-4786-a493-035cf9135f49)
-![essence_kernel_-_detail_cards_checklist (1) (2)_page-0001 (2)_page-0002](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/94475140/e48198b5-34fe-4b1f-b8d6-da4fc2253e92)
-![essence_kernel_-_detail_cards_checklist (1) (2)_page-0001 (2)_page-0003](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/94475140/ce03eee4-1141-4592-ad25-d9a11983387b)
-![essence_kernel_-_detail_cards_checklist (1) (2)_page-0001 (2)_page-0004](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/94475140/3caf247c-9f07-429e-a17a-ac9e4bb7349b)
-![essence_kernel_-_detail_cards_checklist (1) (2)_page-0001 (2)_page-0005](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/94475140/f284de6e-a5fc-4fe7-a7cd-e8152fcdf30a)
-![essence_kernel_-_detail_cards_checklist (1) (2)_page-0001 (2)_page-0006](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/94475140/b589aeb9-c407-4e9d-9f9f-47d69260e752)
+
+![essence_kernel_-_detail_cards_checklist (1) (2)_page-0001](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/aafe843e-51ec-4ae7-b529-8ab58e8998f7)
+![essence_kernel_-_detail_cards_checklist (1) (2)_page-0002](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/66e641e9-91ce-4414-a765-167311928b63)
+![essence_kernel_-_detail_cards_checklist (1) (2)_page-0003](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/d1b1e680-1092-4d81-ae8a-1e1cb81905f2)
+![essence_kernel_-_detail_cards_checklist (1) (2)_page-0004](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/72022045-e947-46a7-9dd9-fbea94116670)
+![essence_kernel_-_detail_cards_checklist (1) (2)_page-0005](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/f7df1439-cb1c-4583-b64c-a53cafa98c85)
+![essence_kernel_-_detail_cards_checklist (1) (2)_page-0006](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/3c1d64b2-cad0-4955-bc83-7d7e2903cc80)
 
 
 # Alphas Prioritarios:
