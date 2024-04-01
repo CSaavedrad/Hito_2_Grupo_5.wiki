@@ -1,6 +1,6 @@
 # [Home](home)
 ### INF 239
-- [Objetivos y criterios de exito]()
+- [Objetivos y criterios de exito](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Objetivos-y-criterios-de-exito)
 - [Actores relevantes y Diagrama de contexto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Diagrama-de-contexto)
 - [Modelo de dominio](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-dominio)
 - [Modelo de clases](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-clases)
