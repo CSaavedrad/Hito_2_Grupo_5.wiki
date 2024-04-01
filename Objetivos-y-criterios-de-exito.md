@@ -1,8 +1,8 @@
-Objetivos 
+# Objetivos 
 * 
 * 
 * 
-Criterios de exito
+# Criterios de exito
 * 
 * 
 * 
