@@ -9,6 +9,29 @@ haciendo uso de SEMAT realizaremos una autoevaluación del proyecto base de INF 
 ![essence_kernel_-_detail_cards_checklist (1) (2)_page-0006](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/3c1d64b2-cad0-4955-bc83-7d7e2903cc80)
 
 
+# Estados de los alphas:
+## STAKEHOLDERS:
+Los Stakeholders se encuentran in agreement con lo que hemos hecho y vamos a hacer, esto se expresó en la reunión y presentación.
+
+## OPPORTUNITY:
+Se encuentra en Value Stablished pues en la presentación, el cliente expresó lo importante que es el sistema, para que se utilizará y el criterio de éxito. Todo esto se reiteró en la presentación final.
+
+## SOFTWARE SYSTEM:
+Se encuentra en el estado demonstrable pues se demostró la utilidad del software en la presentación final del semestre pasado en la que el cliente pudo ver el sistema funcionando.
+
+## WORK:
+Se encuentra en started, ya fue acordado que vamos a hacer y se han hecho avances que fueron comprobados por el cliente en la presentación final del semestre pasado.
+
+## WAY OF WORKING:
+In place, la forma de trabajo fue acordada entre los miembros del grupo y esta siendo aplicada desde esta entrega.
+
+## TEAM:
+Collaborating, el equipo fue formado y entre los integrantes del grupo decidimos los medio de comunicación a usar y estamos trabajando eficientemente.
+
+## REQUIREMENTS:
+Coherent, los requisitos fueron acordados con el cliente en la presentación y fueron discutidos más a fondo conforme fue avanzando el semestre.
+
+
 # Alphas Prioritarios:
 ## REQUIREMENTS:
 Creemos que este es un alpha prioritario dado que el proyecto va a ser modificado por el cliente en esta nueva etapa, por lo tanto, los requisitos del sistema van a ser distintos. Esto provoca la necesidad de volver a analizar la coherencia, factibilidad entre otros.
