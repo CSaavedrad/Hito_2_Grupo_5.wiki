@@ -7,4 +7,4 @@ Bienvenido a la Wiki del grupo 6 inf 225
 ## INF 225
 * [Autoevaluación del proyecto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Autoevaluación-del-proyecto)
 * [Retrospectiva](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Análisis-de-Riesgos)
-* [Cambios realizados por el cliente]()
+* [Cambios realizados por el cliente](cambios-realizados-por-el-cliente)
