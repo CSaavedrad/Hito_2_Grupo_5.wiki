@@ -6,4 +6,4 @@
 - [Modelo de clases](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Modelo-de-clases)
 ### INF 225
 - [Autoevaluación del proyecto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Autoevaluación-del-proyecto)
-- [Análisis de Riesgos](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Análisis-de-Riesgos)
+- [Retrospectiva](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Análisis-de-Riesgos)
