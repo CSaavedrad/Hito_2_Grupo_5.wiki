@@ -1,9 +1,9 @@
 # Actores Relevantes
 
 * Organizador de taller
-* Insumos
+* ~Insumos~
 * Talleristas
-* Sistema de busqueda
+* Sistema de búsqueda
 
 # Diagrama de contexto
 ##Diagrama Antiguo:
