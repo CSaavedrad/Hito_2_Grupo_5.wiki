@@ -1,3 +1,5 @@
+\* Los objetivos presentados el semestre pasado fueron reescritos para adecuarse al formato que tenían los grupos del profesor Wladimir. Además nuevos objetivos y criterios fueron agregados en base a los cambios que propuso el cliente.
+
 # Objetivos
 * Construir un sistema de búsqueda.
 * Apoyar la creación de talleres.
@@ -7,6 +9,7 @@
 * Almacenar talleristas validados.
 * Registrar estado de contacto.
 * Proveer al tallerista de subir su propuesta.
+
 # Criterios de éxito.
 * Sistema funciona eficientemente. 
 * No requiere un contexto de HW especifico para funcionar.
