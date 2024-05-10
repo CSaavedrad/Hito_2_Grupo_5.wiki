@@ -1,4 +1,4 @@
-# Ingeniería de Software
+
 
 | Caso de Prueba| INPUT | OUTPUT Esperado  | Contexto de ejecución | endpoint| método | HU involucrada | 
 |---------------|-------|------------------|-----------------------|---------|--------|----------------|
