@@ -9,3 +9,4 @@ Bienvenido a la Wiki del grupo 6 inf 225
 * [Justificación Historia de Usuario prioritaria](Justificación-de-Historia-de-Usuario)
 * [Autoevaluación del proyecto](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Autoevaluación-del-proyecto)
 * [Retrospectiva](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Análisis-de-Riesgos)
+* [Casos de prueba](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Casos-de-Prueba)
