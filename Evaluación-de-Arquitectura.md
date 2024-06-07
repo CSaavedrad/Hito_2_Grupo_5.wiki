@@ -6,7 +6,7 @@
 * Como tercer concern tenemos la importancia que le da el cliente a que terceros no puedan entrar a partes de la página a las que no están autorizados, esto esta sobretodo enfocado a que a la hora de contactarse con talleristas para que suban su propuesta de taller estos no puedan modificar partes sensibles de la página. Este concern afecta al atributo de seguridad.
 
 # Trade Offs
-Podemos identificar varios trade off entre estos concerns, el más obvio es que aumentar la seguridad requiere en la mayoría de los casos hacer que la página sea más compleja de usar, por ejemplo si se elige implementar un login es necesario además implementar una forma de hacer estas cuentas de forma que no cualquier persona pueda hacerse una y un sistema de recuperar contraseñas, etc... estos sistemas harán más compleja la plataforma y además será más difícil de usar al tener que recordar una contraseña, lo cual afecta al atributo de usabilidad.
+Podemos identificar trade offs entre estos concerns, el más obvio es que aumentar la seguridad requiere en la mayoría de los casos hacer que la página sea más compleja de usar, por ejemplo si se elige implementar un login es necesario además implementar una forma de hacer estas cuentas de forma que no cualquier persona pueda hacerse una y un sistema de recuperar contraseñas, etc... estos sistemas harán más compleja la plataforma y además será más difícil de usar al tener que recordar una contraseña, lo cual afecta al atributo de usabilidad.
 # Impacto en nuestro proyecto:
 Como ya se mencionó el concern de interoperabilidad del sistema se tradujo en el uso de APIs.
 
