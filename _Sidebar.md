@@ -11,3 +11,4 @@
 * [Casos de prueba](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Casos-de-Prueba)
 * [Evaluación de Arquitectura](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Evaluaci%C3%B3n-de-Arquitectura)
 * [Iteración HU](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Iteraci%C3%B3n-HU)
+* [Inspección de Código con Sonarqube](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Inspecci%C3%B3n-de-C%C3%B3digo-con-Sonarqube)
