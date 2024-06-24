@@ -3,8 +3,10 @@ Al realizar la inspección con sonarcloud encontramos 4 quality issues todos per
 
 # Issues:
 
-* Impacto Medio (Interfaz.py, línea 66): Este issue consiste en el mal uso de formateo de string, estamos usando f"http://localhost:3000/generar_enlace" que es llamado como un formateo de string pero no se esta utilizando esta cualidad correctamente (Ya que no hay una variable siendo reemplazada con el uso de {}). Sonarcloud nos dice que esto puede generar errores pues al no estar formateado correctamente podría haber un error en el string generado y que esto tiene un impacto medio en nuestro proyecto. Nosotros no hemos tenido problema a la hora de usar el string por lo que no consideramos que tenga mayor impacto, sin embargo se cambiara para evitar confusiones futuras y lograr que el código esté más limpio.
-
+* Impacto Medio (Interfaz.py, línea 66): Este issue consiste en el mal uso de formateo de string, estamos usando 
+f"ht<span>tp://</span>localhost:3000/generar_enlace" que es llamado como un formateo de string pero no se esta utilizando esta cualidad correctamente (Ya que no hay una variable siendo reemplazada con el uso de {}). Sonarcloud nos dice que esto puede generar errores pues al no estar formateado correctamente podría haber un error en el string generado y que esto tiene un impacto medio en nuestro proyecto. Nosotros no hemos tenido problema a la hora de usar el string por lo que no consideramos que tenga mayor impacto, sin embargo se cambiara para evitar confusiones futuras y lograr que el código esté más limpio.
+![Issue-1](https://raw.githubusercontent.com/CSaavedrad/Hito_2_Grupo_5/master/Codes/inspections/Primera%20inspecci%C3%B3n/Issue-1.JPG)
 * Impacto Bajo 1 (app.js, línea 1): Este issue consiste en un import a json que no esta siendo usado en el archivo app.js. Similar al anterior consideramos que no tiene mayor impacto en nuestro proyecto pero se removerá este import para mantener el código ordenado.
-
+![Issue-2](https://raw.githubusercontent.com/CSaavedrad/Hito_2_Grupo_5/master/Codes/inspections/Primera%20inspecci%C3%B3n/Issue-2.JPG)
 * Impacto Bajo 2 (app.js, línea 74): En este issue tenemos un return redundante ya que si lo quitamos en ese punto del código retornará de cualquier manera. Similar a los anteriores no tiene mayor implicancia en la ejecución del código pero se quitará para lograr mayor calidad.
+![Issue-3](https://raw.githubusercontent.com/CSaavedrad/Hito_2_Grupo_5/master/Codes/inspections/Primera%20inspecci%C3%B3n/Issue-3.JPG)
