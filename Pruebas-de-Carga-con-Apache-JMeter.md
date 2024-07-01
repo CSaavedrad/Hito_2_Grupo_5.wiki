@@ -1,4 +1,4 @@
 # Resultado de pruebas 
-Consideramos que para el alcance del proyecto en las pruebas se comporto de muy buena forma ya que se rechazaron muy pocas búsquedas pese a se realizo una prueba de carga sobredimensionada para APPRENDE ya que es una pyme y el proyecto es una aplicación interna de la empresa igualmente se simularon 99 instancias entre búsquedas , revisiones de historial y validación de contacto en 3 segundos 
+Consideramos que para el alcance del proyecto en las pruebas se comporto de muy buena forma ya que se rechazaron muy pocas búsquedas pese a se realizo una prueba de carga sobredimensionada para APPRENDE ya que es una pyme y el proyecto es una aplicación interna de la empresa igualmente se simularon 99 instancias entre búsquedas , revisiones de historial y validación de contacto en 3 segundos ,pero también hay que considerar que en general tiene un pobre desempeño en tiempos de respuesta con casos de 13 segundos 
 # Conclusión
-El proyecto demostró capacidad mas que suficiente para APPRENDE tanto a mediano y largo plazo al soportar una buena carga de solicitudes en un corto periodo de tiempo
+El proyecto demostró capacidad suficiente para APPRENDE al soportar una buena carga de solicitudes en un corto periodo de tiempo , pero con una gran demora en su respuesta en este ámbito se debería intentar mejorar su desempeño
