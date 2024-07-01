@@ -2,7 +2,7 @@
 Se diseñó un plan de pruebas que cuente con 99 usuarios. El periodo de lanzamiento de los usuarios se fue bajando desde 10 segundos hasta alcanzar alguno que comience a dar problemas en el sistema. De modo que el resultado fue un periodo de 3 segundo con dos ejecuciones por usuario. 
 ![Grupo de Usuarios](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/3e3f548b-304e-4bb9-ab22-bd6e2782a96a)
 
-Se consideraron 3 pruebas:
+Considerando este formato se consideraron 3 pruebas correspondientes a 3 endpoints importantes en nuestra aplicación: 
 - Búsqueda de Taller
 ![Prueba Búsqueda](https://github.com/CSaavedrad/Hito_2_Grupo_5/assets/128843340/e21434fd-d616-4d97-ba8a-fe965f7f9935)
 
