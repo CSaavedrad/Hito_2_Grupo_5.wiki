@@ -26,5 +26,7 @@ A continuación se ejecutó la prueba de Búsqueda, mostrando los siguientes res
 
 # Resultado de pruebas 
 Consideramos que para el alcance del proyecto, las pruebas se comportaron de muy buena forma ya que se rechazaron muy pocas búsquedas pese a se realizo una prueba de carga sobredimensionada para el Sistema de búsqueda de APPRENDE, dado que es una pyme y que el proyecto es una aplicación interna de la empresa. Igualmente se simularon 99 instancias entre búsquedas, revisiones de historial y validación de contacto en 3 segundos, pero también hay que considerar que en general tiene un pobre desempeño en tiempos de respuesta con casos de 13 segundos. 
+Este desempeño se puede deber al tiempo de respuesta que presenta OpenAI, dado que habrían 99 usuarios consultando una búsqueda en un corto periodo de tiempo, el sistema de prompts puede llegar a saturarse y aumentar en tiempo. 
+
 # Conclusión
 El proyecto demostró capacidad suficiente para APPRENDE al soportar una buena carga de solicitudes en un corto periodo de tiempo, pero con una gran demora en su respuesta en este ámbito se debería intentar mejorar su desempeño
