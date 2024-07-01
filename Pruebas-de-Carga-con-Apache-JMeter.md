@@ -29,4 +29,4 @@ Consideramos que para el alcance del proyecto, las pruebas se comportaron de muy
 Este desempeño se puede deber al tiempo de respuesta que presenta OpenAI, dado que habrían 99 usuarios consultando una búsqueda en un corto periodo de tiempo, el sistema de prompts puede llegar a saturarse y aumentar en tiempo. 
 
 # Conclusión
-El proyecto demostró capacidad suficiente para APPRENDE al soportar una buena carga de solicitudes en un corto periodo de tiempo, pero con una gran demora en su respuesta en este ámbito se debería intentar mejorar su desempeño
+El proyecto demostró capacidad suficiente para APPRENDE al soportar una buena carga de solicitudes en un corto periodo de tiempo, pero con una gran demora en su respuesta, esto tiene que ver con un trade off entre la automatización de resultados y el tiempo de respuesta, ya que al automatizar la búsqueda estamos dependiendo de ChatGPT y de un webscrapper los cúales son los principales culpables de la demora. Consideramos que para el cliente es más importante la facilidad de uso de la aplicación que el tiempo de respuesta, aún así podrían hacerse esfuerzos de disminuir esta demora.
