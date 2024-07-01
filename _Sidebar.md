@@ -12,4 +12,5 @@
 * [Evaluación de Arquitectura](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Evaluaci%C3%B3n-de-Arquitectura)
 * [Iteración HU](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Iteraci%C3%B3n-HU)
 * [Inspección de Código con Sonarqube](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Inspecci%C3%B3n-de-C%C3%B3digo-con-Sonarqube)
+* [Mejoramiento de HU](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Mejoramiento-de-HU)
 * [Pruebas de Carga en Apache JMeter](https://github.com/CSaavedrad/Hito_2_Grupo_5/wiki/Pruebas-de-Carga-con-Apache-JMeter)
